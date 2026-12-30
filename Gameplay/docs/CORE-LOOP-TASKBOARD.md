@@ -3,9 +3,9 @@
 ## P0 (must unblock)
 | Task | Acceptance Criteria | Owner | Status |
 |---|---|---|---|
-| Player controller baseline | Move, jump, interact reliably | [Owner] | TODO |
-| Combat encounter prototype | One enemy type + damage loop + clear feedback | [Owner] | TODO |
-| Objective chain prototype | Start → mid-step → completion event | [Owner] | TODO |
+| Player controller baseline | Move, jump, interact reliably | [Owner] | IN PROGRESS |
+| Combat encounter prototype | One enemy type + damage loop + clear feedback | [Owner] | IN PROGRESS |
+| Objective chain prototype | Start → mid-step → completion event | [Owner] | IN PROGRESS |
 | Extraction trigger | Enter extraction area and complete timer/condition | [Owner] | TODO |
 | Fail/reset loop | Death/failure returns player to runnable state quickly | [Owner] | TODO |
 
