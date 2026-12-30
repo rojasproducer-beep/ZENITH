@@ -1,0 +1,542 @@
+[
+  {
+    "id": "r00",
+    "orig": "ChatGPT Image Dec 30, 2026, 12_44_27 AM.png",
+    "category": "character",
+    "subject": "Crackdown-style tactical suit lineup sheet, Vanguard Phantom Spectre",
+    "style": "blue-black sci-fi render, neon UI panels",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r01",
+    "orig": "Gemini_Generated_Image_f16b196369a661d5 (1).jpeg",
+    "category": "vehicle",
+    "subject": "European coupe interceptor 3-stage morphing progression sheet",
+    "style": "grey studio render, side profile",
+    "stage_notes": "Stages 0, 5, 10 in pure side view, three separate cars left to right; alternative sports-coupe design, not the Urban Interceptor",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r02",
+    "orig": "Gemini_Generated_Image_f16b196369a661d5 (2).jpeg",
+    "category": "vehicle",
+    "subject": "Agency off-road SUV interceptor transformation timeline sheet",
+    "style": "grey studio render, side profile",
+    "stage_notes": "Stages 0, 5, 10 in side view, three separate SUVs left to right; alternative off-road vehicle, not the Urban Interceptor",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r03",
+    "orig": "Gemini_Generated_Image_f16b196369a661d5 (3).jpeg",
+    "category": "vehicle",
+    "subject": "Futuristic sports car interceptor 3-stage morphing sheet",
+    "style": "grey studio render, side profile",
+    "stage_notes": "Stages 0, 5, 10 in side view, three separate supercars left to right; alternative design, not the Urban Interceptor",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r04",
+    "orig": "Gemini_Generated_Image_f16b196369a661d5.jpeg",
+    "category": "vehicle",
+    "subject": "Urban Interceptor 3-stage morphing progression sheet, side views",
+    "style": "light grey studio render, side profile",
+    "stage_notes": "Stages 0, 5, 10 in side view, three separate vehicles left to right (unattended factory worn / occupied mid-evolution / full apex); Gemini 3-stage master sheet",
+    "duplicate_of": "",
+    "use": "approved reference"
+  },
+  {
+    "id": "r05",
+    "orig": "download (1).png",
+    "category": "vehicle",
+    "subject": "Urban Interceptor Stage 0, front three-quarter view",
+    "style": "grey studio render, matte dark grey and raw steel",
+    "stage_notes": "Stage 0 only, front three-quarter view on seamless grey studio backdrop",
+    "duplicate_of": "",
+    "use": "approved reference"
+  },
+  {
+    "id": "r06",
+    "orig": "download.png",
+    "category": "vehicle",
+    "subject": "Urban Interceptor Stage 0, left side profile",
+    "style": "grey studio render, matte dark grey and raw steel",
+    "stage_notes": "Stage 0 only, pure side view on seamless grey studio backdrop",
+    "duplicate_of": "",
+    "use": "approved reference"
+  },
+  {
+    "id": "r07",
+    "orig": "richard-jordan-001.jpg",
+    "category": "ui_prop",
+    "subject": "Graffiti decals, pin-up poster and card artwork sheet",
+    "style": "flat graphic sticker art, pink/teal pop",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r08",
+    "orig": "richard-jordan-001a.jpg",
+    "category": "ui_prop",
+    "subject": "Hard-case prop turnaround, six views, two colorways",
+    "style": "stylized game concept render, teal/red",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r09",
+    "orig": "richard-jordan-002.jpg",
+    "category": "character",
+    "subject": "Three street faction members with chained dog",
+    "style": "loose concept painting, green/yellow on white",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r10",
+    "orig": "richard-jordan-003.jpg",
+    "category": "character",
+    "subject": "Squad of armored agency soldiers with rifles, action poses",
+    "style": "concept painting, teal/purple on white",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r11",
+    "orig": "richard-jordan-004.jpg",
+    "category": "character",
+    "subject": "Armored gunner in three combat poses, twin weapons",
+    "style": "concept painting, red-grey armor on white",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r12",
+    "orig": "richard-jordan-005.jpg",
+    "category": "character",
+    "subject": "Agency riot trooper turnaround with ENF shield",
+    "style": "line-art plus painted render, dark blue",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r13",
+    "orig": "richard-jordan-006.jpg",
+    "category": "character",
+    "subject": "Male agent in blue armored suit, front and back",
+    "style": "grey studio render, blue-black armor",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r14",
+    "orig": "richard-jordan-006a.jpg",
+    "category": "character",
+    "subject": "Female agent in black bodysuit, three angles turnaround",
+    "style": "dark blue holographic UI render",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r15",
+    "orig": "richard-jordan-007.jpg",
+    "category": "character",
+    "subject": "Male agent in black armor, three upgrade tiers shown",
+    "style": "dark blue holographic UI render",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r16",
+    "orig": "richard-jordan-008.jpg",
+    "category": "character",
+    "subject": "Grey bipedal mech robot, five angle turnaround",
+    "style": "sketchy concept line art, yellow accents",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r17",
+    "orig": "richard-jordan-009.jpg",
+    "category": "environment",
+    "subject": "Two agents overlooking neon shanty city at sunset",
+    "style": "painted key art, teal/orange neon dusk",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r18",
+    "orig": "richard-jordan-010.jpg",
+    "category": "character",
+    "subject": "Six civilian NPC outfit variations, full body",
+    "style": "concept line-and-wash, yellow/blue/black",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r19",
+    "orig": "richard-jordan-010a.jpg",
+    "category": "character",
+    "subject": "Three female characters with blue energy, plus back views",
+    "style": "grey background concept painting, blue/yellow",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r20",
+    "orig": "richard-jordan-011.jpg",
+    "category": "environment",
+    "subject": "Desert wasteland with glowing blue crystal and crashed ship",
+    "style": "painted concept art, dusty ochre and cyan",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r21",
+    "orig": "richard-jordan-011dd.jpg",
+    "category": "environment",
+    "subject": "Waterfront shanty town under elevated highway, morning haze",
+    "style": "painted concept art, warm haze teal shadows",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r22",
+    "orig": "richard-jordan-011e.jpg",
+    "category": "environment",
+    "subject": "Abandoned city street, car and neon building at dusk",
+    "style": "painted concept art, teal/gold dusk",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r23",
+    "orig": "richard-jordan-012aa.jpg",
+    "category": "character",
+    "subject": "Three hazmat and civilian NPC designs with gas",
+    "style": "muted grey concept painting, orange/teal",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r24",
+    "orig": "richard-jordan-013.jpg",
+    "category": "character",
+    "subject": "Armored agent firing pose plus orthographic line turnaround",
+    "style": "green-glow concept art with grey linework",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r25",
+    "orig": "richard-jordan-014.jpg",
+    "category": "character",
+    "subject": "Five female civilian characters in blazer outfits",
+    "style": "concept line-and-wash, red/grey on white",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r26",
+    "orig": "richard-jordan-015.jpg",
+    "category": "character",
+    "subject": "Humanoid robot with wing packs, flight poses",
+    "style": "dark teal concept painting, red accents",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r27",
+    "orig": "richard-jordan-016.jpg",
+    "category": "character",
+    "subject": "Hooded cybernetic agent, front and back views",
+    "style": "dark teal concept painting, red accents",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r28",
+    "orig": "richard-jordan-017.jpg",
+    "category": "character",
+    "subject": "Bald agent full body plus scarred face close-up",
+    "style": "painted concept art on white, blue-grey",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r29",
+    "orig": "richard-jordan-018.jpg",
+    "category": "character",
+    "subject": "Three heavy mech robot designs, concept variants",
+    "style": "painted concept art on white, green/red",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r30",
+    "orig": "richard-jordan-019.jpg",
+    "category": "character",
+    "subject": "Brute armored enemy, front and back turnaround",
+    "style": "painted concept art on white, maroon/black",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r31",
+    "orig": "richard-jordan-020.jpg",
+    "category": "ui_prop",
+    "subject": "Four vertical district poster cards, stylized icons",
+    "style": "flat vector poster art, bold duotones",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r32",
+    "orig": "richard-jordan-021.jpg",
+    "category": "environment",
+    "subject": "Three black-and-white city environment greybox panels",
+    "style": "monochrome value study, greyscale sketch",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r33",
+    "orig": "richard-jordan-022.jpg",
+    "category": "environment",
+    "subject": "Four futuristic cityscape paintings with storm clouds",
+    "style": "painted matte, blue-grey storm light",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r34",
+    "orig": "saved-image-file_000000000788921283e4bbd0cf33be61.jpg",
+    "category": "vehicle",
+    "subject": "Black carbon-fiber hypercar with cyan neon lights, high three-quarter",
+    "style": "clean CGI render on white, cyan glow",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r35",
+    "orig": "saved-image-file_0000000018dc921291fb69825378d575.jpg",
+    "category": "vehicle",
+    "subject": "Street race between sports cars, explosions and neon city",
+    "style": "dynamic digital illustration, magenta/cyan night",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r36",
+    "orig": "saved-image-file_0000000020a89212b4ad527ef299d2de.jpg",
+    "category": "environment",
+    "subject": "Giant mech stomping through ruined city, heroes fighting",
+    "style": "painted key art, brown haze blue accents",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r37",
+    "orig": "saved-image-file_00000000229492129967619c64a036ff.jpg",
+    "category": "environment",
+    "subject": "Agent on rooftop overlooking bright futuristic skyline",
+    "style": "anime-influenced digital painting, bright blue",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r38",
+    "orig": "saved-image-file_000000002d309212a8fde2f3a16bb08d.jpg",
+    "category": "vehicle",
+    "subject": "Black modified sports car in parking garage, cyan underglow",
+    "style": "photoreal render, dark garage cyan light",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r39",
+    "orig": "saved-image-file_0000000037d09212ac499c052fda13a8.jpg",
+    "category": "vehicle",
+    "subject": "Widebody black muscle car on overcast industrial street",
+    "style": "photoreal render, desaturated grey",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r40",
+    "orig": "saved-image-file_000000004f0c921292bd74831d874167.jpg",
+    "category": "vehicle",
+    "subject": "Two muscle cars in explosive neon city chase",
+    "style": "CGI action illustration, orange/cyan neon",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r41",
+    "orig": "saved-image-file_00000000504c92128055fa3c8fbf498b.jpg",
+    "category": "vehicle",
+    "subject": "Armored black concept supercar in dim workshop",
+    "style": "dark moody render, matte black",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r42",
+    "orig": "saved-image-file_000000006c8c92129b59be6bf0d3db01.jpg",
+    "category": "character",
+    "subject": "Many soldiers and heroes leaping through exploding city",
+    "style": "comic-style digital illustration, orange/blue",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r43",
+    "orig": "saved-image-file_000000007c789212b015c15db02514ba.jpg",
+    "category": "vehicle",
+    "subject": "Grey armored 4x4 tactical rover, red rim light",
+    "style": "dark studio render, red/cyan lighting",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r44",
+    "orig": "saved-image-file_0000000093e49212a5a88679a8384cc8.jpg",
+    "category": "character",
+    "subject": "Giant armored robot fighting heroes in neon city, cinematic",
+    "style": "stylized digital illustration, purple/orange",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r45",
+    "orig": "saved-image-file_000000009fe09212ab4531786dffe8e6.jpg",
+    "category": "environment",
+    "subject": "Aerial view of burning futuristic city, explosions everywhere",
+    "style": "3D game render, warm orange/blue",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r46",
+    "orig": "saved-image-file_00000000a9949212904dd7c87cf7f22f.jpg",
+    "category": "vehicle",
+    "subject": "Dark electric sedan with cyan light strips in tunnel",
+    "style": "photoreal render, cold cyan palette",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r47",
+    "orig": "saved-image-file_00000000af509212ae44464776a55c4f.jpg",
+    "category": "character",
+    "subject": "Giant mech in rainy neon street, tiny fleeing people",
+    "style": "rainy cyberpunk illustration, blue/orange",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r48",
+    "orig": "saved-image-file_00000000b5e49212ac6ae1712659fe3e.jpg",
+    "category": "character",
+    "subject": "Armored agent mid-air jump over industrial port, sunset",
+    "style": "3D game screenshot look, orange sunset",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r49",
+    "orig": "saved-image-file_00000000c2ac9212b2969b9f8b28509a.jpg",
+    "category": "vehicle",
+    "subject": "Black supercar on turntable in white studio",
+    "style": "studio photography, glossy black on white",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r50",
+    "orig": "saved-image-file_00000000c6a49212842eb439f2329fe6.jpg",
+    "category": "environment",
+    "subject": "Agent overlooking neon cyberpunk skyline at night",
+    "style": "3D render, dark blue with neon signs",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r51",
+    "orig": "saved-image-file_00000000db0892128253ab48de709106.jpg",
+    "category": "vehicle",
+    "subject": "Silver sports car on hex-circuit board, cyan glow",
+    "style": "digital illustration, dark teal circuit glow",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  },
+  {
+    "id": "r52",
+    "orig": "saved-image-file_00000000e4b4921282eb482bb4657966.jpg",
+    "category": "environment",
+    "subject": "Neon megacity skyline with flying vehicles at dusk",
+    "style": "painted sci-fi matte, purple/orange",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "style reference"
+  },
+  {
+    "id": "r53",
+    "orig": "saved-image-file_00000000e9a89212be77ef01cde20bcf.jpg",
+    "category": "character",
+    "subject": "Hero in blue suit leaping through exploding neon city",
+    "style": "stylized action illustration, cyan/magenta",
+    "stage_notes": "",
+    "duplicate_of": "",
+    "use": "secondary reference"
+  }
+]
