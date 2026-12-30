@@ -1,0 +1,31 @@
+# PROJECT ZENITH | Production handoff • V2.5 HOLD
+
+Resume at Phase 04D. Do not restart from scratch. This is a working summary, not a substitute for the two original briefs. No new model, character or game milestone is approved by this document.
+
+## Direction and decisions
+Original PC/Steam Unreal Engine 5 third-person open-world shooter. Superhuman traversal, combat, character growth and a transforming vehicle. Single-player first; multiplayer later. Character and vehicle progression are independent. Initial direction and engineering decisions (phases 01–03) established. Keep cancelled BLOCK RAID separate. Never restore it or commit changes in the parent workspace.
+
+Urban Interceptor: 4.40 × 2.00 × 1.45 m; two independently steered front wheels, one centred rear, tri-motor electric drive, low forward-biased centre of mass, arcade handling grounded in physics. Single fighter seat, canopy lifts then slides back, exposed rear swingarm, permanently installed upgrade hardware and adaptive materials. Apex speed target 220 mph, not a measured result. One vehicle, 11 levels (0–10), three design anchors (0, 5, 10). Do not freeze topology before comparing all anchors.
+
+## Source of truth and files
+Workspace: `C:/Users/TYG3R/.abacusai-bot/session-home/` • isolated repo: `Zenith/` • Blender: `D:/blender.exe` (5.3.1). Source folder: `C:/Users/TYG3R/Pictures/GAME TWO CRACKDOWN LIKE GAME/IMAGES REF/`.
+
+1. `Gemini_Generated_Image_f16b196369a661d5.jpeg` — original 1344 × 756 three-stage master overrides generated views. Approved Stage 0 excerpt: workspace `Urban_Interceptor_Stage_0.png` (441 × 198).
+2. `download.png` — approved V1.0 side; `download (1).png` — approved V1.1 front three-quarter. Both 2048 × 1152. Workspace previews `ref1.png` side, `ref0.png` front. No approved top or rear view.
+3. `ChatGPT Image Dec 30, 2026, 12_44_27 AM.png` — newly supplied character design board; reference only, not in current workbook. Preserve separately.
+4. `Zenith/Fit/Zenith-Master.xlsx` — four sheets: Master, Plates, Iterations, Review gates; 4 embedded sources and 12 comparison renders. Update the old user-only approval wording to reflect delegated review before relying on it. Original full briefs were not available to the first reviewer; recover both before certifying full alignment.
+
+## Actual work
+V2.0 modular Blender prototype rejected visually. Local Git commit `3aa46ce`, tag `v2.0`, generator `Zenith/build.py`. V2.1 traced side sections and repositioned wheels. V2.2 revised glass, seat, intake and arches. V2.3 exposed arm and changed canopy. V2.4 axle, sill and wheel details. V2.5 road wear, rim detail and camera changes. `Zenith/Fit/V21` through `V25` hold separate models and renders. V2.5 source `Fit/pass5.py` depends on `build.py`; latest `Fit/V25/Interceptor.blend`, `Interceptor.glb`, `Profile.png`, `Front.png`, `Rear.png`. Blender file reopened and GLB imported. GLB dimensions 4.4311 × 2.0001 × 1.5096 m, lateral wheel positions −0.809 / +0.809 / 0 m. Fit/ still untracked; checkpoint selected files locally, excluding preliminary crops. No confirmed GitHub push. No playable UE5 build, functioning transformation rig or character animation demonstrated.
+
+## Next gate — independent reviewer returned HOLD
+1. Preserve V2.5. Work in V26. Compare matched cameras to both approved views and original crop. Use registered silhouette and wireframe overlays. Locate bounding extremes; correct +31.1 mm length and +59.6 mm height without scaling width or distorting wheels. Check wheel contact.
+2. Smooth canopy seam/roof joint and reveal interior; integrate unbroken lamps and sculpt intake/splitter; restore lower silver flank; taper arm and detail pivot; replace cloudy mottling with directional road grime. Fix faceting, seams and overlaps.
+3. Show front, side, rear, top and chase-camera images, before/after pairs and measured discrepancies. Check single seat, canopy clearance through lift/slide, steering, rotation, suspension, arm travel and pivots. Separate visual acceptance from later UE5 collision, scale and gameplay validation. Never mark missing tests passed.
+4. A fresh independent AI must compare each decision against the actual references and both original game briefs. User delegates approval only after all applicable points pass. Record evidence and verdict; repeat failed work, not the same render. Escalate missing evidence. Minimize paid calls, no automatic paid media retries. Report milestones with screenshots and real animation captures when available. User ceiling: 5,000 credits additional, not a target. Previous assistant also proposed conservative 5,000 balance floor. Check live balance and baseline before substantial work; account changes are not per-task charges. Do not reset budget on model switch.
+
+## Only after Stage 0 passes
+04E–H: Independently extract Stage 5 then 10 from the original master without AI generation. Preliminary `Fit/Stage5.png` and `Stage10.png` are unapproved and on hold. Verify crops, preserve originals, label upscales; missing angles require separately validated reconstruction, not a crop. Establish high-res side and front three-quarter references for each. 04I–J: register all three stages and compare hard points, body, wheels, armor, lighting and aero. Define mechanical deployments, compatible morphs and materials. 05–07: unified production mesh, rig, animation, evolution previews, UE5 integration and tests.
+
+## Character and game backlog
+Board: Vanguard (power/durability/dominance): MK-II Heavy Assault, Stealth Infiltrator, Urban Tactical, Elite Command. Phantom (speed/precision/stealth): MK-II Shadow Ops, Arctic Cold Ops, Strike Assault, Nexus Spy. Spectre (intelligence/control/superiority): Command Tactical Leader, Tech Support, Warlock Heavy Support, Brute Assault. Three base designs plus 12 variants, not established progression levels. Register after review. Define original male/female base, intermediate and maximum physiques, seven attribute systems per briefs, modular armor, skeleton, locomotion, traversal, combat and movement tests. Then weapons, equipment, city, factions, missions and UE5 vertical slice. Document actual progress with visual comparisons, not estimates of completion.
