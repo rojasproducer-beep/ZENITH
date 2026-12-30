@@ -77,7 +77,7 @@ for side in (-1,1):
  path('Bumper blade',[(53,68,250),(55,101,249),(69,127,247),(87,150,245),(100,159,243)],1.22,cyan)
 # upper greenhouse
 P=group('02 | Canopy',par=root)
-roof=[(141,201,55,192),(202,177,80,180),(260,149,99,176),(322,123,101,172),(375,108,99,167),(427,101,96,163),(478,101,91,159),(517,104,87,146),(552,109,82,135),(590,116,74,134),(651,128,60,139),(701,140,49,144),(736,147,41,149)]
+roof=[(141,201,55,170),(202,177,80,159),(260,149,99,154),(322,123,101,150),(375,108,99,145),(427,101,96,141),(478,101,91,137),(517,104,87,128),(552,109,82,120),(590,116,74,122),(651,128,60,131),(701,140,49,142),(736,147,41,149)]
 rs=smooth(roof,6)
 def arc(row,u):
  x,t,w,h=row;return (x,w*sin(u),t+(h-t)*(1-cos(u)**2)**1.39)
@@ -117,7 +117,7 @@ s.render.resolution_x=1600;s.render.resolution_y=900;s.cycles.samples=18;b.conte
 # V26 ground-line fix: front wheels +18mm (up), rear -6mm (down)
 import math as _m
 for o in root.children:
- if o.name.startswith('Wheel | FL') or o.name.startswith('Wheel | FR'): o.location.z-=.002
+ if o.name.startswith('Wheel | FL') or o.name.startswith('Wheel | FR'): o.location.z-=.012
  if o.name.startswith('Wheel | Rear'): o.location.z-=.006
 for name in ['Profile','Front','Rear']:
  s.camera=b.data.objects[name];s.render.filepath=out+'/'+name+'.png';b.ops.render.render(write_still=True)
