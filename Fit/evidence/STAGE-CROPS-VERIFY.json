@@ -1,0 +1,182 @@
+{
+ "urban_interceptor": {
+  "source": "Gemini_Generated_Image_f16b196369a661d5.jpeg",
+  "size": [
+   1344,
+   756
+  ],
+  "stages": {
+   "stage0": {
+    "box": [
+     26,
+     311,
+     447,
+     470
+    ],
+    "w": 421,
+    "h": 159,
+    "aspect": 2.648,
+    "edge_bleed": false
+   },
+   "stage5": {
+    "box": [
+     462,
+     312,
+     882,
+     470
+    ],
+    "w": 420,
+    "h": 158,
+    "aspect": 2.658,
+    "edge_bleed": false
+   },
+   "stage10": {
+    "box": [
+     897,
+     309,
+     1323,
+     470
+    ],
+    "w": 426,
+    "h": 161,
+    "aspect": 2.646,
+    "edge_bleed": false
+   }
+  }
+ },
+ "european_coupe": {
+  "source": "Gemini_Generated_Image_f16b196369a661d5 (1).jpeg",
+  "size": [
+   1344,
+   756
+  ],
+  "stages": {
+   "stage0": {
+    "box": [
+     25,
+     339,
+     459,
+     484
+    ],
+    "w": 434,
+    "h": 145,
+    "aspect": 2.993,
+    "edge_bleed": true
+   },
+   "stage5": {
+    "box": [
+     436,
+     338,
+     907,
+     484
+    ],
+    "w": 471,
+    "h": 146,
+    "aspect": 3.226,
+    "edge_bleed": true
+   },
+   "stage10": {
+    "box": [
+     884,
+     336,
+     1322,
+     484
+    ],
+    "w": 438,
+    "h": 148,
+    "aspect": 2.959,
+    "edge_bleed": true
+   }
+  }
+ },
+ "offroad_suv": {
+  "source": "Gemini_Generated_Image_f16b196369a661d5 (2).jpeg",
+  "size": [
+   1344,
+   756
+  ],
+  "stages": {
+   "stage0": {
+    "box": [
+     20,
+     304,
+     449,
+     504
+    ],
+    "w": 429,
+    "h": 200,
+    "aspect": 2.145,
+    "edge_bleed": false
+   },
+   "stage5": {
+    "box": [
+     455,
+     283,
+     888,
+     505
+    ],
+    "w": 433,
+    "h": 222,
+    "aspect": 1.95,
+    "edge_bleed": false
+   },
+   "stage10": {
+    "box": [
+     889,
+     272,
+     1324,
+     505
+    ],
+    "w": 435,
+    "h": 233,
+    "aspect": 1.867,
+    "edge_bleed": false
+   }
+  }
+ },
+ "sports_car": {
+  "source": "Gemini_Generated_Image_f16b196369a661d5 (3).jpeg",
+  "size": [
+   1344,
+   756
+  ],
+  "stages": {
+   "stage0": {
+    "box": [
+     14,
+     335,
+     459,
+     475
+    ],
+    "w": 445,
+    "h": 140,
+    "aspect": 3.179,
+    "edge_bleed": true
+   },
+   "stage5": {
+    "box": [
+     436,
+     335,
+     907,
+     475
+    ],
+    "w": 471,
+    "h": 140,
+    "aspect": 3.364,
+    "edge_bleed": true
+   },
+   "stage10": {
+    "box": [
+     884,
+     331,
+     1332,
+     475
+    ],
+    "w": 448,
+    "h": 144,
+    "aspect": 3.111,
+    "edge_bleed": true
+   }
+  }
+ }
+}
