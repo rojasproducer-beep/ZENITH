@@ -1,0 +1,3 @@
+[submodule "Plugins/UnrealJolt"]
+	path = Plugins/UnrealJolt
+	url = https://github.com/Yadhu-S/UnrealJolt.git
