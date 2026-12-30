@@ -48,6 +48,35 @@ If any track has no concrete artifact by the next check, escalate and reassign w
 2. World: assign owner and enforce first blockout scene/file before next check.
 3. Gameplay: require P0 breakdown doc drop + extraction/fail status movement before next check.
 
+## Snapshot 04 — 2026-12-30 04:30 EST
+
+### Global status
+- First artifact files have landed across Character, World, and Gameplay tracks.
+- Initial escalation condition is cleared for missing first artifacts.
+- Validation track is now unblocked to begin checklist execution.
+
+### Artifact drops (new)
+- Character: `Characters/greybox/char_v01_greybox-spec.json`
+- Character log: `Characters/docs/CHARACTER-DIMENSIONS-LOG.md`
+- World: `World/blockout/stage0_slice_v01.layout.json`
+- World log: `World/docs/WORLD-DIMENSIONS-LOG.md`
+- Gameplay: `Gameplay/docs/CORE-LOOP-P0-BREAKDOWN.md`
+- Gameplay board update: extraction + fail/reset moved to IN PROGRESS
+
+### Track snapshot
+| Track | Status | Artifact progress | Blocker status | Next check |
+|---|---|---|---|---|
+| Character | IN PROGRESS | First artifact dropped | No blocker logged | 06:00 EST |
+| World | IN PROGRESS | First artifact dropped | No blocker logged | 06:00 EST |
+| Gameplay | IN PROGRESS | P0 breakdown dropped; 5 P0 tasks now IN PROGRESS | No blocker logged | 06:00 EST |
+| Vehicle support | SUPPORT | Available for integration touchpoints | Non-blocking | 06:00 EST |
+| Validation | READY | Unblocked by first artifacts; start checklist run | Start now | 06:00 EST |
+
+### Next actions window
+1. Character: deliver `CHARACTER-DAY1-REVIEW.md`.
+2. World: deliver `WORLD-DAY1-REVIEW.md`.
+3. Gameplay: produce first runnable loop test note and issue list.
+
 ## Snapshot 03 — 2026-12-30 04:30 EST
 
 ### Global status

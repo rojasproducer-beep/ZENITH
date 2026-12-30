@@ -6,8 +6,8 @@
 | Player controller baseline | Move, jump, interact reliably | [Owner] | IN PROGRESS |
 | Combat encounter prototype | One enemy type + damage loop + clear feedback | [Owner] | IN PROGRESS |
 | Objective chain prototype | Start → mid-step → completion event | [Owner] | IN PROGRESS |
-| Extraction trigger | Enter extraction area and complete timer/condition | [Owner] | TODO |
-| Fail/reset loop | Death/failure returns player to runnable state quickly | [Owner] | TODO |
+| Extraction trigger | Enter extraction area and complete timer/condition | [Owner] | IN PROGRESS |
+| Fail/reset loop | Death/failure returns player to runnable state quickly | [Owner] | IN PROGRESS |
 
 ## P1 (next)
 | Task | Acceptance Criteria | Owner | Status |

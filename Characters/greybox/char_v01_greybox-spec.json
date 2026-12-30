@@ -1,0 +1,16 @@
+{
+  "artifact": "char_v01_greybox",
+  "stage": "Stage 0",
+  "mode": "greybox-only",
+  "units": "meters",
+  "capsule": {
+    "height": 1.8,
+    "radius": 0.4
+  },
+  "camera_offset": {
+    "back": 2.8,
+    "up": 1.5
+  },
+  "poses": ["a_pose", "gameplay_ready"],
+  "notes": "Primitive layout artifact only. No materials or textures."
+}
