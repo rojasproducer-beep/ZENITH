@@ -8,11 +8,11 @@
 ## Track status board
 | Track | Owner | Start | Current status | Next output | Blocker |
 |---|---|---|---|---|---|
-| Character | [name] | [time] | IN PROGRESS | char_v01_greybox + dimensions log | [none/fill] |
-| World | [name] | [time] | IN PROGRESS | stage0_slice_v01 + dimensions log | [none/fill] |
-| Gameplay | [name] | [time] | IN PROGRESS | P0 breakdown + updated taskboard | [none/fill] |
-| Vehicle support | [name] | [time] | SUPPORT | fit baseline notes for integration | [none/fill] |
-| Validation | [name] | [time] | READY | blocker triage sheet | [none/fill] |
+| Character | [name] | 04:28 EST | IN PROGRESS | char_v01_greybox + dimensions log | None logged |
+| World | [name] | 04:28 EST | IN PROGRESS | stage0_slice_v01 + dimensions log | None logged |
+| Gameplay | [name] | 04:28 EST | IN PROGRESS | P0 breakdown + updated taskboard | None logged |
+| Vehicle support | [name] | 04:28 EST | SUPPORT | fit baseline notes for integration | Non-blocking |
+| Validation | [name] | 04:28 EST | READY | blocker triage sheet | Waiting on first artifacts |
 
 ## End-of-day gate
 Day 1 is complete only if all three primary tracks produce:
