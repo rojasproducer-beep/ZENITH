@@ -26,3 +26,24 @@ Mode: Greybox-only
 
 ### Escalation rule active
 If any track has no concrete artifact by the next check, escalate and reassign within the same day.
+
+## Snapshot 02 — 2026-12-30 04:29 EST
+
+### Global status
+- No net-new build artifacts landed since Snapshot 01.
+- Character/world artifact paths are still pending.
+- Gameplay P0 work remains in progress with 3 active items.
+
+### Track snapshot
+| Track | Status | Artifact progress | Blocker status | Next check |
+|---|---|---|---|---|
+| Character | IN PROGRESS | `Characters/greybox/` output not posted yet | Missing first artifact path | 06:00 EST |
+| World | IN PROGRESS | `World/blockout/` still empty | Missing first slice file | 06:00 EST |
+| Gameplay | IN PROGRESS | 3 P0 tasks in progress, extraction/fail still TODO | No blocker logged | 06:00 EST |
+| Vehicle support | SUPPORT | Stable support baseline available | Non-blocking | 06:00 EST |
+| Validation | READY | Waiting on first artifacts from primary tracks | Dependency wait | 06:00 EST |
+
+### Escalation actions queued
+1. Character: assign owner and enforce first artifact drop before next check.
+2. World: assign owner and enforce first blockout scene/file before next check.
+3. Gameplay: require P0 breakdown doc drop + extraction/fail status movement before next check.
