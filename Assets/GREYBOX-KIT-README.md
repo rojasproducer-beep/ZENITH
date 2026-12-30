@@ -17,3 +17,12 @@ Rebuild: `D:/blender.exe -b -P Fit/tools/build_vehicle_greybox.py` and `D:/blend
 2. V26 Interceptor ortho set is in `Fit/ortho/V26/`. I corrected a front/back/left/right camera mix-up in `Fit/tools/ortho_views.py`, but have not re-rendered it since.
 3. The 3-wheel layout (1 rear wheel) is applied to the Interceptor only.
 4. Character proportions need measuring from `ZENITH_L01..L10` sheets before they count as locked.
+
+## Update: findings after opening the character greybox sheets
+- Each `ZENITH_Lxx_greybox.png` is a 3x3 grid: THREE different bodies (rows: heavy male, female, male variant) x front/side/back. Proxy characters `char_L01..L10` model one generic body and must be split into 3 body types before they count as matching the references.
+- Measurement by threshold is unreliable (textured background close to figure grey). Needs per-cell manual calibration or a segmentation tool.
+- Characters sub-task blocked earlier only by folder permissions; sheets can be copied into `Characters/references/` if that route is wanted.
+
+## Update: UE5 and world
+- UE 5.9 project `UE/ZenithGreybox` created headless; 33 GLBs imported with 0 failures (`Fit/evidence/validation-ue5-v26/import-log.txt`). Scale, pivots, collision and PIE not yet checked in-editor.
+- Meridian Basin macro blockout (`World/blockout/meridian_macro_v01.glb`, renders in `World/renders/`) built from `World/design/world_concept_v01.json`.
