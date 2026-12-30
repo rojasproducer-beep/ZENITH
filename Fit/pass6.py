@@ -18,32 +18,39 @@ cell=[(181,193,94,213,280,308),(250,186,118,215,296,318),(309,176,133,218,306,31
 shell('Shoulder and undercut',cell,silver,.65)
 # sculpted wedge
 shell('Nose',[(52,247,69,252,256,258),(56,242,80,254,263,266),(71,231,91,254,271,280),(93,218,103,253,275,281),(132,205,96,251,274,294),(173,192,91,237,270,292),(213,188,90,224,270,298),(251,190,85,227,268,294)],dark,.9)
-shell('Lower splitter',[(61,306,85,308,309,310),(69,305,107,309,313,315),(99,303,143,310,316,319),(121,291,131,311,319,321)],under,.8)
-shell('Intake throat',[(74,279,66,284,304,305),(86,273,82,284,303,307),(110,269,94,286,304,309)],black,.4)
+shell('Lower splitter',[(60,307,88,309,311,314),(70,306,113,310,316,320),(101,304,149,311,320,325),(125,292,137,313,323,329)],under,.84)
+shell('Intake throat',[(74,281,72,286,309,313),(88,274,89,286,309,315),(114,270,103,288,311,319)],black,.46)
 for side in [-1,1]:
  def path(n,pts,r,a):return line(n,[(x,y*side,z) for x,y,z in pts],r,a)
  def panel(n,rows,a,rad=1):return skin(n,[[(x,y*side,z) for y,z in pairs] for x,pairs in rows],a,rad)
  # variable fender crown, wrapping tightly around tire
  rs=[]
- for x,t,w,j,bot in smooth([(58,244,102,249,256),(76,229,133,246,272),(98,216,153,243,307),(119,207,162,238,300),(145,199,167,228,230),(183,193,169,214,212),(220,193,168,216,218),(251,197,165,232,245),(279,201,159,235,319),(307,208,149,231,275),(320,215,145,232,253),(322,222,143,231,240)],5):
+ for x,t,w,j,bot in smooth([(58,244,100,249,256),(76,229,130,246,272),(98,216,150,243,307),(119,207,160,238,300),(145,199,165,228,230),(183,193,167,214,212),(220,193,166,216,218),(251,197,163,232,245),(279,201,157,235,319),(307,208,147,231,275),(320,215,143,232,253),(322,222,141,231,240)],7):
   d=x-191;low=289-sqrt(max(0,76**2-d*d)) if abs(d)<=76 else bot
   if 94<x<115 or 267<x<278:low=319
   if 115<=x<=267:low=289-sqrt(max(0,76**2-d*d))
-  low=max(t+6,low);edge=min(low-1,t+min(30,(low-t)*.73));inn=min(70,w-25)
-  rs.append((x,[(inn,t+8),(w-(w-inn)*.62,t+1),(w-(w-inn)*.4,t),(w-6,t+(edge-t)*.42),(w,edge),(w-1,low),(w-14,low),(w-14,edge),(inn,t+28)]))
- panel('Front clamshell',rs,dark,.75)
+  low=max(t+6,low);edge=min(low-1,t+min(28,(low-t)*.69));inn=min(68,w-24)
+  rs.append((x,[(inn,t+7),(w-(w-inn)*.58,t+1),(w-(w-inn)*.35,t),(w-5,t+(edge-t)*.38),(w,edge),(w-.6,low),(w-12,low),(w-13,edge),(inn,t+25)]))
+ panel('Front clamshell',rs,dark,.95)
  # lip
  path('Wheel well',[(191+76*cos(t),min(163,165-max(0,191+76*cos(t)-220)*.14),289-76*sin(t)) for t in [i*m.pi/64 for i in range(65)]],1.8,trim)
  panel('Intake cheek',[(62,[(72,254),(106,251),(106,260),(77,267)]),(80,[(75,259),(136,247),(136,302),(89,306)]),(98,[(74,246),(153,242),(152,314),(91,307)]),(111,[(76,244),(158,239),(158,316),(100,314)])],dark,1.5)
- path('Lamp surround',[(53,68,251),(58,99,250),(71,126,248),(90,149,246),(106,158,245)],4.1,trim)
- path('Running light',[(51,70,251),(55,99,250),(68,126,248),(87,149,246),(104,158,245)],1.63,cyan)
- path('Upper light',[(67,120,244),(78,135,242),(95,151,241),(101,154,241)],1,cyan)
+ path('Lamp surround',[(52,68,251),(57,99,250),(70,126,248),(89,149,246),(106,159,245)],3.7,trim)
+ path('Running light',[(51,69,251),(56,99,250),(69,126,248),(88,149,246),(105,159,245)],1.82,cyan)
+ path('Upper light',[(66,119,244),(78,135,242),(95,151,241),(102,155,241)],1.04,cyan)
+ path('Lamp strip blend',[(57,99,250),(70,126,248),(88,149,246)],.92,cyan)
  path('Side repeater',[(284,159,233),(312,148,229)],1.65,trim);path('Marker',[(286,160,233),(312,149,229)],.65,rim)
- path('Tail optic',[(723,59,172),(764,46,167),(786,33,163),(790,0,163)],2,red)
+ path('Tail optic',[(723,59,170),(764,46,165),(786,33,161),(790,0,161)],2.15,red)
+ path('Ducktail strip',[(731,48,165),(766,37,161),(788,24,159),(790,0,159)],1.05,red)
  if False:path('Lower rocker',[(262,121,324),(348,122,319),(454,112,310),(540,93,298)],1.6,dark)
-# air dam and worn alloys
-for a,strength in [(silver,.17),(dark,.15),(steel,.44),(rim,.32),(under,.19)]:
- tree=a.node_tree;nodes=tree.nodes;link=tree.links.new;bs=nodes.get('Principled BSDF');col=tuple(bs.inputs[0].default_value);tex=nodes.new('ShaderNodeTexNoise');tex.inputs['Scale'].default_value=78;tex.inputs['Detail'].default_value=6;coord=nodes.new('ShaderNodeTexCoord');link(coord.outputs['Object'],tex.inputs['Vector']);ramp=nodes.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].position=.29;ramp.color_ramp.elements[1].position=.61;ramp.color_ramp.elements[0].color=tuple(v*(1-strength) for v in col[:3])+(1,);ramp.color_ramp.elements[1].color=col;link(tex.outputs[0],ramp.inputs[0]);link(ramp.outputs[0],bs.inputs[0]);bs.inputs['Roughness'].default_value=.43
+# air dam and worn alloys (silver flank kept clean/satin)
+for a,strength,scale,detail in [(silver,.05,185,3),(dark,.08,140,4),(steel,.24,95,5),(rim,.19,90,5),(under,.12,88,5)]:
+ tree=a.node_tree;nodes=tree.nodes;link=tree.links.new;bs=nodes.get('Principled BSDF');col=tuple(bs.inputs[0].default_value)
+ tex=nodes.new('ShaderNodeTexNoise');tex.inputs['Scale'].default_value=scale;tex.inputs['Detail'].default_value=detail
+ coord=nodes.new('ShaderNodeTexCoord');link(coord.outputs['Object'],tex.inputs['Vector'])
+ ramp=nodes.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].position=.34;ramp.color_ramp.elements[1].position=.69
+ ramp.color_ramp.elements[0].color=tuple(v*(1-strength) for v in col[:3])+(1,);ramp.color_ramp.elements[1].color=col
+ link(tex.outputs[0],ramp.inputs[0]);link(ramp.outputs[0],bs.inputs[0]);bs.inputs['Roughness'].default_value=.37 if a==silver else .42
 for nm,c,r in [('Seat',(.016,.015,.014),.58)]:
  leather=mat(nm,c,0,r)
  for x,y,z,sc in [(456,0,148,(.078,.238,.28)),(480,0,138,(.062,.128,.127)),(431,28,154,(.065,.084,.168)),(431,-28,154,(.065,.084,.168)),(339,0,181,(.18,.37,.072))]:
@@ -56,13 +63,13 @@ for side in [-1,1]:
  for i in range(10):
   t=i*pi/5;cyl('Hub screws',pt(191+14*cos(t),side*164,288+14*sin(t)),.008,.016,black,N=8)
 # Lower panel road film and local abrasion, object-space coordinates
-for a in (silver,steel,rim,dark,under):
+for a,bump_s in ((silver,.06),(steel,.11),(rim,.1),(dark,.08),(under,.09)):
  tree=a.node_tree;nodes=tree.nodes;wire=tree.links.new;bs=nodes.get('Principled BSDF');previous=bs.inputs[0].links[0].from_socket
  def node(name):return nodes.new('ShaderNode'+name)
- co=node('TexCoord');sep=node('SeparateXYZ');wire(co.outputs['Object'],sep.inputs[0]);dirt=node('TexNoise');wire(co.outputs['Object'],dirt.inputs[0]);dirt.inputs['Scale'].default_value=6;dirt.inputs['Detail'].default_value=8;dirt.inputs['Roughness'].default_value=.75
- factor=node('MapRange');wire(sep.outputs['Z'],factor.inputs[0]);factor.inputs[1].default_value=.16;factor.inputs[2].default_value=1.1;factor.inputs[3].default_value=.94;factor.inputs[4].default_value=.06
- ra=node('ValToRGB');wire(dirt.outputs[0],ra.inputs[0]);r=ra.color_ramp;r.elements[0].position=.37;r.elements[0].color=(.055,.04,.033,1);r.elements[1].position=.61;r.elements[1].color=(1,1,1,1)
- mul=node('MixRGB');mul.blend_type='MULTIPLY';wire(factor.outputs[0],mul.inputs[0]);wire(previous,mul.inputs[1]);wire(ra.outputs[0],mul.inputs[2]);wire(mul.outputs[0],bs.inputs[0]);bump=node('Bump');bump.inputs['Strength'].default_value=.15;bump.inputs['Distance'].default_value=.001;wire(dirt.outputs[0],bump.inputs['Height']);wire(bump.outputs[0],bs.inputs['Normal'])
+ co=node('TexCoord');sep=node('SeparateXYZ');wire(co.outputs['Object'],sep.inputs[0]);dirt=node('TexNoise');wire(co.outputs['Object'],dirt.inputs[0]);dirt.inputs['Scale'].default_value=10;dirt.inputs['Detail'].default_value=5;dirt.inputs['Roughness'].default_value=.63
+ factor=node('MapRange');wire(sep.outputs['Z'],factor.inputs[0]);factor.inputs[1].default_value=.21;factor.inputs[2].default_value=1.05;factor.inputs[3].default_value=.9;factor.inputs[4].default_value=.12
+ ra=node('ValToRGB');wire(dirt.outputs[0],ra.inputs[0]);r=ra.color_ramp;r.elements[0].position=.42;r.elements[0].color=(.055,.043,.034,1);r.elements[1].position=.68;r.elements[1].color=(1,1,1,1)
+ mul=node('MixRGB');mul.blend_type='MULTIPLY';wire(factor.outputs[0],mul.inputs[0]);wire(previous,mul.inputs[1]);wire(ra.outputs[0],mul.inputs[2]);wire(mul.outputs[0],bs.inputs[0]);bump=node('Bump');bump.inputs['Strength'].default_value=bump_s;bump.inputs['Distance'].default_value=.0008;wire(dirt.outputs[0],bump.inputs['Height']);wire(bump.outputs[0],bs.inputs['Normal'])
 for side in [-1,1]:
  path('DRL blade',[(52,70,250),(56,99,250),(68,126,248),(87,150,246),(102,159,245)],1.6,cyan)
  for rad,dep in [(46,162),(49,161),(33,159),(24,160)]:
@@ -77,26 +84,29 @@ for side in (-1,1):
  path('Bumper blade',[(53,68,250),(55,101,249),(69,127,247),(87,150,245),(100,159,243)],1.22,cyan)
 # upper greenhouse
 P=group('02 | Canopy',par=root)
-roof=[(141,201,55,170),(202,177,80,159),(260,149,99,154),(322,123,101,150),(375,108,99,145),(427,101,96,141),(478,101,91,137),(517,104,87,128),(552,109,82,120),(590,116,74,122),(651,128,60,131),(701,140,49,142),(736,147,41,149)]
+roof=[(141,201,55,170),(202,177,80,159),(260,149,99,154),(322,112,101,150),(375,96,99,145),(427,92,96,145),(478,92,91,141),(517,95,87,132),(552,99,82,124),(590,106,74,122),(651,128,60,131),(701,140,49,142),(736,147,41,149)]
 rs=smooth(roof,6)
 def arc(row,u):
  x,t,w,h=row;return (x,w*sin(u),t+(h-t)*(1-cos(u)**2)**1.39)
 rings=[[arc(r,j*pi/60) for j in range(30,-31,-1)] for r in rs];skin('Glazing',rings,smoke,.55)
-shell('Intake throat',[(74,279,66,284,304,305),(86,273,82,284,303,307),(110,269,94,286,304,309)],black,.4)
+shell('Intake throat',[(74,281,72,286,309,313),(88,274,89,286,309,315),(114,270,103,288,311,319)],black,.46)
 for side in [-1,1]:
- path('Canopy gasket',[(x,w,h) for x,t,w,h in rs],1.85,trim)
+ path('Canopy gasket',[(x,w,h) for x,t,w,h in rs],2.02,trim)
  path('A pillar',[arc(rs[i],u) for i,u in [(14,1.57),(16,1.22),(19,1.08),(21,.95),(23,.8),(25,.6),(26,.4),(26,0)]],3.1,trim)
  # Surface-tracked seam below
  if False:path('Tail seam',[(532,75,107),(551,84,134),(566,102,163),(575,111,186),(564,108,204),(534,112,234),(489,102,278)],.65,under)
- path('Door shutline',[(535,72,119),(551,82,133),(565,98,158),(575,111.5,185),(569,111,198),(554,114,216),(543,114,228),(525,111,244),(489,101,272)],.59,under)
-loft('Roof shell' ,[[pt(*arc((r[0],r[1]-1,r[2]+.35,r[3]-.7),j*pi/60)) for j in range(14,-15,-1)] for r in rs[26:]],dark,0,False,False)
+ path('Door shutline',[(535,72,121),(551,82,134),(565,98,158),(575,111.2,184),(570,111,197),(556,113.5,214),(544,114,227),(527,111.5,243),(489,101,271)],.55,under)
+ path('Canopy reveal',[(535,70,116),(551,80,131),(565,96,155),(574,108.5,181),(569,108.2,194),(555,111,212),(543,111.2,224),(525,108.5,240),(489,98,268)],.42,trim)
+loft('Roof shell' ,[[pt(*arc((r[0],r[1]-.8,r[2]+.22,r[3]-.5),j*pi/60)) for j in range(14,-15,-1)] for r in rs[26:]],dark,0,False,False)
 P=group('04 | Swingarm pivot',pt(548,0,280),root)
 for side in (-1,1):
  def arm(n,arr,w,a):plate(n,[((x-548)/S,(280-z)/S) for x,z in arr],side*.311,w,a,.018)
- arm('Forged upper',[(545,281),(562,263),(592,252),(636,244),(665,245),(732,265),(741,277),(721,275),(657,264),(611,264),(587,279)],.12,silver)
- arm('Forged lower',[(545,279),(608,278),(646,285),(721,282),(739,280),(738,294),(654,303),(623,302),(569,293)],.12,silver)
- arm('Heel',[(546,280),(568,262),(654,256),(640,270),(646,288),(575,288)],.134,silver)
- arm('Inset',[(557,279),(568,267),(596,264),(601,275),(596,282)],.145,steel)
+ arm('Forged upper',[(544,281),(560,262),(590,251),(634,244),(664,245),(731,264),(741,275),(724,274),(661,263),(613,264),(586,279)],.11,silver)
+ arm('Forged lower',[(545,279),(607,277),(646,284),(721,281),(739,280),(737,292),(654,301),(623,300),(569,292)],.105,silver)
+ arm('Heel',[(546,280),(567,263),(652,257),(641,270),(646,287),(576,287)],.122,silver)
+ arm('Inset',[(557,279),(568,267),(596,264),(601,274),(596,281)],.136,steel)
+ cyl('Pivot boss',((550-548)/S,side*.311,(280-276)/S),.05,.07,steel)
+ cyl('Pivot boss core',((550-548)/S,side*.311,(280-276)/S),.03,.076,under)
  cyl('Axle connection',((723-548)/S,0,1/S),.068,.67,under)
  for r,w,a in [(.086,.144,silver),(.064,.151,iron),(.039,.155,under),(.02,.16,steel)]:cyl('Axle',((723-548)/S,side*.311,1/S),r,w,a)
 exec(src[src.index('# wheels,'):src.index('# Recalculate')].replace('-1.58,-.83,.41,.41,.28','X(191),-.809,Z(288),.397,.282').replace('-1.58,.83,.41,.41,.28','X(191),.809,Z(288),.397,.282').replace('1.58,0,.42,.42,.38','X(723),0,Z(279),.432,.38') .replace('steel if y else iron','iron if y else under').replace('dr=.027','dr=.020').replace('dt=.027','dt=.020'))
@@ -118,6 +128,6 @@ s.render.resolution_x=1600;s.render.resolution_y=900;s.cycles.samples=18;b.conte
 import math as _m
 for o in root.children:
  if o.name.startswith('Wheel | FL') or o.name.startswith('Wheel | FR'): o.location.z-=.012
- if o.name.startswith('Wheel | Rear'): o.location.z-=.006
+ if o.name.startswith('Wheel | Rear'): o.location.z+=.006
 for name in ['Profile','Front','Rear']:
  s.camera=b.data.objects[name];s.render.filepath=out+'/'+name+'.png';b.ops.render.render(write_still=True)

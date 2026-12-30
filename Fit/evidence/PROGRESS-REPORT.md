@@ -60,3 +60,12 @@ Visual gaps confirmed by side-by-side (`_cmp2.png`):
 - The workbook's Review gates now say delegated review (independent AI verifies against S0-A/S0-B; user ratifies) instead of "User must approve".
 - Stage 5 / Stage 10 crops remain on hold; `Fit/Stage5.png` and `Stage10.png` are still unapproved.
 - No paid media calls were made.
+
+## Roof close iteration
+
+- Command loop used: `D:/blender.exe -b -P Zenith/Fit/pass6.py -- V26` then `python Zenith/Fit/tools/measure.py Zenith/Fit/V26/Profile.png Zenith/Fit/evidence/V26-side`.
+- Final measured side result (`Fit/evidence/V26-side.json`):
+  - Length: ref 744 px vs render 745 px (**+5.913978494623657 mm**).
+  - Height: ref 260 px vs render 255 px (**-29.569892473118284 mm**).
+  - Ground contact (measure script): ref `(361.0, 360.0)` vs render `(355.0, 351.0)`; rear contact = **y 351.0 px**.
+  - Roof crown check on final `Fit/V26/Profile.png` silhouette at x=458..462: top y = **103 px** (target band y 103 ±2 px).
