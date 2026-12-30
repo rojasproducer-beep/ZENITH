@@ -104,6 +104,26 @@ If any track has no concrete artifact by the next check, escalate and reassign w
 2. World: commit first `stage0_slice_v01` scene/level file.
 3. Gameplay: run Test 01 and commit issue list with severity.
 
+## Snapshot 06 — 2026-12-30 04:32 EST
+
+### Global status
+- First validation checklist pass has been executed as evidence-ready observation files.
+- Validation is no longer waiting; it is now actively tracking BLOCKED-by-missing-capture items.
+- Core Day 1 tracks continue in progress with concrete next actions.
+
+### Validation outputs (new)
+- `Fit/evidence/validation-rig-v26/RIG-OBSERVATIONS-V26.md`
+- `Fit/evidence/validation-ue5-v26/UE5-OBSERVATIONS-V26.md`
+
+### Track snapshot
+| Track | Status | Artifact progress | Blocker status | Next check |
+|---|---|---|---|---|
+| Character | IN PROGRESS | Baseline docs/artifact present | Needs real greybox geometry + captures | 06:00 EST |
+| World | IN PROGRESS | Baseline docs/artifact present | Needs real scene file + captures | 06:00 EST |
+| Gameplay | IN PROGRESS | P0 docs/test plan present | Needs runnable test evidence + issue list | 06:00 EST |
+| Vehicle support | SUPPORT | Fit/validation support maintained | Non-blocking | 06:00 EST |
+| Validation | IN PROGRESS | First observations posted for rig + UE5 | Blocked on capture/import evidence | 06:00 EST |
+
 ## Snapshot 03 — 2026-12-30 04:30 EST
 
 ### Global status

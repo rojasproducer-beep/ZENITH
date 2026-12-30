@@ -12,7 +12,7 @@
 | World | [name] | 04:28 EST | IN PROGRESS | stage0_slice_v01 + dimensions log + day1 review | Needs first actual scene file + captures (04:31) |
 | Gameplay | [name] | 04:28 EST | IN PROGRESS | P0 breakdown + updated taskboard + day1 review | Needs first runnable loop evidence + issue list (04:31) |
 | Vehicle support | [name] | 04:28 EST | SUPPORT | fit baseline notes for integration | Non-blocking |
-| Validation | [name] | 04:28 EST | READY | blocker triage sheet | Day1 review package posted; start first checklist pass now |
+| Validation | [name] | 04:28 EST | IN PROGRESS | blocker triage sheet + first observations | Rig/UE5 observation files posted; waiting on capture/import evidence |
 
 ## End-of-day gate
 Day 1 is complete only if all three primary tracks produce:
