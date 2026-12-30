@@ -1,0 +1,23 @@
+# ZENITH — Core Loop Taskboard
+
+## P0 (must unblock)
+| Task | Acceptance Criteria | Owner | Status |
+|---|---|---|---|
+| Player controller baseline | Move, jump, interact reliably | [Owner] | TODO |
+| Combat encounter prototype | One enemy type + damage loop + clear feedback | [Owner] | TODO |
+| Objective chain prototype | Start → mid-step → completion event | [Owner] | TODO |
+| Extraction trigger | Enter extraction area and complete timer/condition | [Owner] | TODO |
+| Fail/reset loop | Death/failure returns player to runnable state quickly | [Owner] | TODO |
+
+## P1 (next)
+| Task | Acceptance Criteria | Owner | Status |
+|---|---|---|---|
+| Reward/progression placeholder | End of run awards token/currency placeholder | [Owner] | TODO |
+| Spawn/flow tuning pass | Encounter pacing shows travel/combat rhythm | [Owner] | TODO |
+| Vehicle integration checkpoint | Enter/exit and short chase segment works | [Owner] | TODO |
+
+## P2 (later)
+| Task | Acceptance Criteria | Owner | Status |
+|---|---|---|---|
+| Telemetry pass | Basic event logs for loop phases | [Owner] | TODO |
+| Balancing pass | TTK / objective timings first pass | [Owner] | TODO |
