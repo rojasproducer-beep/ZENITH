@@ -1,0 +1,447 @@
+{
+ "artifact": "stage0_slice_v02",
+ "stage": "Stage 0",
+ "mode": "greybox-only",
+ "units": "m",
+ "playable_extents_m": {
+  "x_min": -300,
+  "x_max": 300,
+  "y_min": -220,
+  "y_max": 220,
+  "z_min": 0,
+  "z_max": 120
+ },
+ "metrics": {
+  "vehicle_lane_min_width": 12,
+  "choke_gap_width": 9,
+  "cover_height": 1.6,
+  "roof_level": 14
+ },
+ "routes": {
+  "critical_path": [
+   [
+    "spawn",
+    -250,
+    0
+   ],
+   [
+    "arena_alpha_edge",
+    -80,
+    -30
+   ],
+   [
+    "mid_objective",
+    0,
+    0
+   ],
+   [
+    "choke_beta",
+    110,
+    0
+   ],
+   [
+    "extraction",
+    250,
+    0
+   ]
+  ],
+  "optional_loops": {
+   "east_loop": [
+    "road_east_n",
+    "road_east_c",
+    "road_east_s"
+   ],
+   "roof_loop": [
+    "roof_ramp_w",
+    "roof_walk_n",
+    "roof_ramp_e"
+   ]
+  }
+ },
+ "encounter_zones": [
+  "arena_alpha",
+  "choke_beta"
+ ],
+ "boxes": [
+  {
+   "id": "ground",
+   "kind": "ground",
+   "x": 0,
+   "y": 0,
+   "sx": 600,
+   "sy": 440,
+   "sz": 0.5,
+   "z0": -0.5
+  },
+  {
+   "id": "road_main",
+   "kind": "road",
+   "x": 0,
+   "y": 0,
+   "sx": 560,
+   "sy": 12,
+   "sz": 0.1,
+   "z0": 0
+  },
+  {
+   "id": "road_east_n",
+   "kind": "road",
+   "x": 200,
+   "y": -60,
+   "sx": 12,
+   "sy": 120,
+   "sz": 0.1,
+   "z0": 0
+  },
+  {
+   "id": "road_east_s",
+   "kind": "road",
+   "x": 200,
+   "y": -120,
+   "sx": 100,
+   "sy": 12,
+   "sz": 0.1,
+   "z0": 0
+  },
+  {
+   "id": "road_east_c",
+   "kind": "road",
+   "x": 150,
+   "y": -120,
+   "sx": 12,
+   "sy": 120,
+   "sz": 0.1,
+   "z0": 0
+  },
+  {
+   "id": "road_arena",
+   "kind": "road",
+   "x": -80,
+   "y": -30,
+   "sx": 12,
+   "sy": 60,
+   "sz": 0.1,
+   "z0": 0
+  },
+  {
+   "id": "spawn_pad",
+   "kind": "zone",
+   "x": -250,
+   "y": 0,
+   "sx": 30,
+   "sy": 30,
+   "sz": 0.2,
+   "z0": 0
+  },
+  {
+   "id": "spawn_wall_n",
+   "kind": "wall",
+   "x": -250,
+   "y": 22,
+   "sx": 40,
+   "sy": 2,
+   "sz": 4,
+   "z0": 0
+  },
+  {
+   "id": "spawn_wall_s",
+   "kind": "wall",
+   "x": -250,
+   "y": -22,
+   "sx": 40,
+   "sy": 2,
+   "sz": 4,
+   "z0": 0
+  },
+  {
+   "id": "arena_alpha_floor",
+   "kind": "zone",
+   "x": -80,
+   "y": -70,
+   "sx": 60,
+   "sy": 60,
+   "sz": 0.2,
+   "z0": 0
+  },
+  {
+   "id": "arena_cover_0",
+   "kind": "cover",
+   "x": -95,
+   "y": -85,
+   "sx": 6,
+   "sy": 2,
+   "sz": 1.6,
+   "z0": 0
+  },
+  {
+   "id": "arena_cover_1",
+   "kind": "cover",
+   "x": -65,
+   "y": -85,
+   "sx": 6,
+   "sy": 2,
+   "sz": 1.6,
+   "z0": 0
+  },
+  {
+   "id": "arena_cover_2",
+   "kind": "cover",
+   "x": -80,
+   "y": -70,
+   "sx": 6,
+   "sy": 2,
+   "sz": 1.6,
+   "z0": 0
+  },
+  {
+   "id": "arena_cover_3",
+   "kind": "cover",
+   "x": -95,
+   "y": -55,
+   "sx": 6,
+   "sy": 2,
+   "sz": 1.6,
+   "z0": 0
+  },
+  {
+   "id": "arena_cover_4",
+   "kind": "cover",
+   "x": -65,
+   "y": -55,
+   "sx": 6,
+   "sy": 2,
+   "sz": 1.6,
+   "z0": 0
+  },
+  {
+   "id": "arena_wall_w1",
+   "kind": "wall",
+   "x": -110,
+   "y": -85,
+   "sx": 2,
+   "sy": 24,
+   "sz": 5,
+   "z0": 0
+  },
+  {
+   "id": "arena_wall_w2",
+   "kind": "wall",
+   "x": -110,
+   "y": -55,
+   "sx": 2,
+   "sy": 16,
+   "sz": 5,
+   "z0": 0
+  },
+  {
+   "id": "arena_wall_s",
+   "kind": "wall",
+   "x": -80,
+   "y": -100,
+   "sx": 60,
+   "sy": 2,
+   "sz": 5,
+   "z0": 0
+  },
+  {
+   "id": "arena_wall_e",
+   "kind": "wall",
+   "x": -50,
+   "y": -70,
+   "sx": 2,
+   "sy": 56,
+   "sz": 5,
+   "z0": 0
+  },
+  {
+   "id": "arena_high_ground",
+   "kind": "platform",
+   "x": -60,
+   "y": -92,
+   "sx": 14,
+   "sy": 10,
+   "sz": 3,
+   "z0": 0
+  },
+  {
+   "id": "mid_objective",
+   "kind": "zone",
+   "x": 0,
+   "y": 0,
+   "sx": 40,
+   "sy": 40,
+   "sz": 0.2,
+   "z0": 0
+  },
+  {
+   "id": "mid_tower",
+   "kind": "landmark",
+   "x": 0,
+   "y": 25,
+   "sx": 16,
+   "sy": 16,
+   "sz": 40,
+   "z0": 0
+  },
+  {
+   "id": "mid_bldg_a",
+   "kind": "building",
+   "x": -35,
+   "y": 28,
+   "sx": 22,
+   "sy": 18,
+   "sz": 14,
+   "z0": 0
+  },
+  {
+   "id": "mid_bldg_b",
+   "kind": "building",
+   "x": 35,
+   "y": 28,
+   "sx": 22,
+   "sy": 18,
+   "sz": 14,
+   "z0": 0
+  },
+  {
+   "id": "mid_bldg_c",
+   "kind": "building",
+   "x": 35,
+   "y": -28,
+   "sx": 22,
+   "sy": 18,
+   "sz": 14,
+   "z0": 0
+  },
+  {
+   "id": "mid_bldg_d",
+   "kind": "building",
+   "x": -35,
+   "y": -28,
+   "sx": 22,
+   "sy": 18,
+   "sz": 14,
+   "z0": 0
+  },
+  {
+   "id": "roof_walk_n",
+   "kind": "platform",
+   "x": 0,
+   "y": 28,
+   "sx": 48,
+   "sy": 5,
+   "sz": 14,
+   "z0": 0
+  },
+  {
+   "id": "roof_walk_n_top",
+   "kind": "walkway",
+   "x": 0,
+   "y": 28,
+   "sx": 48,
+   "sy": 5,
+   "sz": 0.4,
+   "z0": 14
+  },
+  {
+   "id": "roof_ramp_w",
+   "kind": "ramp",
+   "x": -62,
+   "y": 28,
+   "sx": 20,
+   "sy": 5,
+   "sz": 14,
+   "z0": 0
+  },
+  {
+   "id": "roof_ramp_e",
+   "kind": "ramp",
+   "x": 62,
+   "y": 28,
+   "sx": 20,
+   "sy": 5,
+   "sz": 14,
+   "z0": 0
+  },
+  {
+   "id": "choke_bldg_n",
+   "kind": "building",
+   "x": 110,
+   "y": 18.5,
+   "sx": 50,
+   "sy": 28,
+   "sz": 16,
+   "z0": 0
+  },
+  {
+   "id": "choke_bldg_s",
+   "kind": "building",
+   "x": 110,
+   "y": -18.5,
+   "sx": 50,
+   "sy": 28,
+   "sz": 16,
+   "z0": 0
+  },
+  {
+   "id": "choke_alley_flank",
+   "kind": "zone",
+   "x": 110,
+   "y": -50,
+   "sx": 50,
+   "sy": 6,
+   "sz": 0.2,
+   "z0": 0
+  },
+  {
+   "id": "choke_flank_roof",
+   "kind": "platform",
+   "x": 135,
+   "y": 0,
+   "sx": 10,
+   "sy": 10,
+   "sz": 6,
+   "z0": 0
+  },
+  {
+   "id": "extract_pad",
+   "kind": "zone",
+   "x": 250,
+   "y": 0,
+   "sx": 30,
+   "sy": 30,
+   "sz": 0.2,
+   "z0": 0
+  },
+  {
+   "id": "extract_beacon",
+   "kind": "landmark",
+   "x": 270,
+   "y": 0,
+   "sx": 4,
+   "sy": 4,
+   "sz": 25,
+   "z0": 0
+  },
+  {
+   "id": "extract_cover_a",
+   "kind": "cover",
+   "x": 235,
+   "y": 12,
+   "sx": 6,
+   "sy": 2,
+   "sz": 1.6,
+   "z0": 0
+  },
+  {
+   "id": "extract_cover_b",
+   "kind": "cover",
+   "x": 235,
+   "y": -12,
+   "sx": 6,
+   "sy": 2,
+   "sz": 1.6,
+   "z0": 0
+  }
+ ]
+}

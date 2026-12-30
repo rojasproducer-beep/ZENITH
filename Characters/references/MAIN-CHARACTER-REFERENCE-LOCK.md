@@ -25,9 +25,9 @@ No alternate style sheets may replace this set unless explicitly approved by use
 
 ## Asset sets recognized
 - Color references: `zenith/color/ZENITH_L01_color.png` … `ZENITH_L10_color.png`
-- Greybox references currently available: `zenith/greybox/ZENITH_L01_greybox.png` … `ZENITH_L05_greybox.png`
+- Greybox references currently available: `zenith/greybox/ZENITH_L01_greybox.png` … `ZENITH_L10_greybox.png` (L06–L10 added, all 10 pairs complete)
 
 ## Execution policy
 - Use this sheet as baseline for silhouette, proportion, and progression by level.
-- Treat missing greybox levels (L06–L10) as pending generation tasks while color references remain authoritative.
+- All 10 color+greybox pairs are locked.
 - Keep vehicle and gameplay integration aligned to these locked character forms.
