@@ -69,3 +69,29 @@ Visual gaps confirmed by side-by-side (`_cmp2.png`):
   - Height: ref 260 px vs render 255 px (**-29.569892473118284 mm**).
   - Ground contact (measure script): ref `(361.0, 360.0)` vs render `(355.0, 351.0)`; rear contact = **y 351.0 px**.
   - Roof crown check on final `Fit/V26/Profile.png` silhouette at x=458..462: top y = **103 px** (target band y 103 ±2 px).
+
+## Surface fixes pass (V26, pass6.py)
+
+Scope: Stage 0 **surface quality only** in `Fit/pass6.py`; silhouette dimensions kept near-locked, no `V25-preserved` edits, no approval claim.
+
+Updated areas in `Fit/pass6.py`:
+- **Canopy seam / roof joint continuity + interior reveal**: adjusted roof row profile (`roof[...]`), tightened `Canopy gasket`, softened `Door shutline`, added `Canopy reveal`, and slightly eased `Roof shell` loft offsets.
+- **Lamp strip integration**: refined `Lamp surround`/`Running light`/`Upper light` continuity and added `Lamp strip blend` bridge stroke.
+- **Intake/splitter deeper throat + lower lip**: deepened `Lower splitter` section and both `Intake throat` definitions (front body + canopy block copy).
+- **Silver flank cleanup (remove cloudy mottling)**: reduced high-frequency mottling in the global material-noise pass and retuned lower road-film/bump pass to cleaner satin with subtler flank breakup.
+- **Swingarm taper + visible pivot boss feel**: tapered `Forged upper/lower/Heel/Inset` plates and added `Pivot boss` + `Pivot boss core` cylinders.
+- **Ducktail raise + trailing red strip read**: nudged `Tail optic` trajectory up/rear and added explicit `Ducktail strip` red edge path.
+- **Reduced front clamshell faceting/seams**: increased clamshell smoothing and softened section transitions/radii.
+
+Render + metric rerun:
+- Render command: `D:/blender.exe -b -P Fit/pass6.py -- V26`
+- Measure command: `python Fit/tools/measure.py Fit/V26/Profile.png Fit/evidence/V26-side` (run from `Fit/tools`, using existing `ref1.png` baseline in that folder)
+
+Measured side-effect on V26-side metrics (`Fit/evidence/V26-side.json`):
+- `length_mm_delta`: **+11.812 mm** (745→747 px vs baseline)
+- `height_mm_delta`: **+70.872 mm** (243→255 px vs baseline)
+- `ground_px` baseline `(353.0, 352.0)` → render `(355.0, 351.0)`
+  - front contact: **+2 px (~+11.8 mm)**
+  - rear contact: **-1 px (~-5.9 mm)**
+
+Net: no major dimensional regression for a surface pass; length drift remains low, with expected vertical recovery from canopy/upper-surface continuity work.
