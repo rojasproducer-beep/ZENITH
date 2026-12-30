@@ -77,6 +77,33 @@ If any track has no concrete artifact by the next check, escalate and reassign w
 2. World: deliver `WORLD-DAY1-REVIEW.md`.
 3. Gameplay: produce first runnable loop test note and issue list.
 
+## Snapshot 05 — 2026-12-30 04:31 EST
+
+### Global status
+- Day 1 review package is now posted for Character, World, and Gameplay.
+- First artifacts are confirmed in all three primary tracks.
+- Validation remains unblocked and can run against current artifacts/checklists.
+
+### New review deliverables
+- `Characters/docs/CHARACTER-DAY1-REVIEW.md`
+- `World/docs/WORLD-DAY1-REVIEW.md`
+- `Gameplay/docs/CORE-LOOP-DAY1-REVIEW.md`
+- `Gameplay/docs/CORE-LOOP-TEST-01.md`
+
+### Track snapshot
+| Track | Status | Artifact progress | Blocker status | Next check |
+|---|---|---|---|---|
+| Character | IN PROGRESS | Baseline artifact + dimensions + day1 review posted | Needs first true geometry file + captures | 06:00 EST |
+| World | IN PROGRESS | Baseline layout + dimensions + day1 review posted | Needs first actual scene file + captures | 06:00 EST |
+| Gameplay | IN PROGRESS | P0 breakdown + test plan + day1 review posted | Needs first runnable loop evidence + issue list | 06:00 EST |
+| Vehicle support | SUPPORT | Fit/validation support package available | Non-blocking | 06:00 EST |
+| Validation | READY | Inputs now sufficient for first checklist pass | Start checklist execution | 06:00 EST |
+
+### Immediate execution orders
+1. Character: commit first `char_v01_greybox` geometry file.
+2. World: commit first `stage0_slice_v01` scene/level file.
+3. Gameplay: run Test 01 and commit issue list with severity.
+
 ## Snapshot 03 — 2026-12-30 04:30 EST
 
 ### Global status

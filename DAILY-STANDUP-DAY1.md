@@ -8,11 +8,11 @@
 ## Track status board
 | Track | Owner | Start | Current status | Next output | Blocker |
 |---|---|---|---|---|---|
-| Character | [name] | 04:28 EST | IN PROGRESS | char_v01_greybox + dimensions log | First artifact dropped at 04:30 EST |
-| World | [name] | 04:28 EST | IN PROGRESS | stage0_slice_v01 + dimensions log | First artifact dropped at 04:30 EST |
-| Gameplay | [name] | 04:28 EST | IN PROGRESS | P0 breakdown + updated taskboard | P0 breakdown posted; extraction/fail now IN PROGRESS (04:30) |
+| Character | [name] | 04:28 EST | IN PROGRESS | char_v01_greybox + dimensions log + day1 review | Needs first true geometry file + captures (04:31) |
+| World | [name] | 04:28 EST | IN PROGRESS | stage0_slice_v01 + dimensions log + day1 review | Needs first actual scene file + captures (04:31) |
+| Gameplay | [name] | 04:28 EST | IN PROGRESS | P0 breakdown + updated taskboard + day1 review | Needs first runnable loop evidence + issue list (04:31) |
 | Vehicle support | [name] | 04:28 EST | SUPPORT | fit baseline notes for integration | Non-blocking |
-| Validation | [name] | 04:28 EST | READY | blocker triage sheet | Primary-track artifacts landed; validation can start |
+| Validation | [name] | 04:28 EST | READY | blocker triage sheet | Day1 review package posted; start first checklist pass now |
 
 ## End-of-day gate
 Day 1 is complete only if all three primary tracks produce:
