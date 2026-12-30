@@ -47,3 +47,24 @@ If any track has no concrete artifact by the next check, escalate and reassign w
 1. Character: assign owner and enforce first artifact drop before next check.
 2. World: assign owner and enforce first blockout scene/file before next check.
 3. Gameplay: require P0 breakdown doc drop + extraction/fail status movement before next check.
+
+## Snapshot 03 — 2026-12-30 04:30 EST
+
+### Global status
+- Still no net-new physical artifacts in Character/World output folders.
+- Gameplay board still shows 3 P0 tasks in progress; extraction/fail remain TODO.
+- Escalation remains active with no closure yet.
+
+### Track snapshot
+| Track | Status | Artifact progress | Blocker status | Next check |
+|---|---|---|---|---|
+| Character | IN PROGRESS | `Characters/` has docs only; no `greybox` artifact folder/file yet | Escalate owner assignment now | 06:00 EST |
+| World | IN PROGRESS | `World/blockout/` still empty | Escalate first scene/file deadline now | 06:00 EST |
+| Gameplay | IN PROGRESS | P0: 3 in progress, extraction + fail/reset still TODO | Escalate movement of at least 1 TODO item | 06:00 EST |
+| Vehicle support | SUPPORT | Baseline support ready; waiting on primary track integration use | Non-blocking | 06:00 EST |
+| Validation | READY | Cannot execute full checks until Character/World first artifacts land | Dependency wait | 06:00 EST |
+
+### Command actions for next window
+1. Character lead posts first artifact path + dimensions log before next check.
+2. World lead posts first blockout scene/file path before next check.
+3. Gameplay lead posts `CORE-LOOP-P0-BREAKDOWN.md` and advances extraction/fail status.
