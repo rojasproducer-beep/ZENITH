@@ -47,7 +47,15 @@ Visual gaps confirmed by side-by-side (`_cmp2.png`):
 - Animation captures (canopy lift/slide, steering, suspension, arm travel) — not started.
 - Ruflo: installed nothing; it is an npm harness for Claude Code/Codex (`npx ruflo@latest init`), no `npx`/`node` on PATH here, and this app has no CLI. Work was swarmed with the sub-agent tool instead (reference classification).
 
-## 4. Notes / corrections
+## 4. Parallel validation tracks
+
+| Track | Scope | Owner | Status | Evidence path |
+|---|---|---|---|---|
+| Rig motion validation | Seat, canopy lift/slide clearance, steering articulation, wheel rotation, suspension travel, arm travel/pivots | [assign] | [not started / in progress / blocked / done] | `Zenith/Fit/evidence/validation-rig-v26/` |
+| UE5 import validation | Import in `D:/UE_5.9` for `Zenith/Fit/V26/Interceptor.glb`; scale, collision, pivot, wheel setup, gameplay sanity | [assign] | [not started / in progress / blocked / done] | `Zenith/Fit/evidence/validation-ue5-v26/` |
+| Consolidation & review packet | Merge both track notes, list blockers, prepare handoff summary (no Stage 0 approval claim) | [assign] | [not started / in progress / blocked / done] | `Zenith/Fit/evidence/PROGRESS-REPORT.md` |
+
+## 5. Notes / corrections
 
 - The workbook's Review gates now say delegated review (independent AI verifies against S0-A/S0-B; user ratifies) instead of "User must approve".
 - Stage 5 / Stage 10 crops remain on hold; `Fit/Stage5.png` and `Stage10.png` are still unapproved.
